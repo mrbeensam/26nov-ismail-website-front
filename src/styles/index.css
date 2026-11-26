@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* =========================================================
+   Design tokens — Ismail Medical.
+   Colours are taken from the logo (heart-in-hand mark):
+   navy #00206d, royal blue #0154bc, bright blue #0271dd, sky #0caeee.
+   Tailwind classes like bg-brand, text-ink, border-line read these.
+   ========================================================= */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* royal blue — links, icons, labels */
+  --color-brand: #0154bc;
+  --color-brand-dark: #013c98;
+  --color-brand-ink: #0154bc;
+  --color-brand-soft: #dde9fb;
+  --color-brand-tint: #eff5fe;
+
+  /* sky blue — main buttons & highlights */
+  --color-accent: #0caeee;
+  --color-accent-dark: #0798d4;
+  --color-accent-ink: #0262c4;   /* bright-blue text on light backgrounds */
+  --color-accent-light: #6fd3f8; /* sky text on dark backgrounds */
+  --color-accent-soft: #e2f5fd;
+  --color-on-accent: #00194f;    /* navy text on sky buttons */
+
+  /* dark surfaces (the logo's navy) */
+  --color-header: #00206d;
+  --color-forest: #001650;       /* hero gradient start */
+  --color-forest-mid: #013c98;   /* hero gradient middle */
+  --color-navy: #001a57;
+
+  /* neutrals */
+  --color-page: #f4f7fc;
+  --color-surface: #ffffff;
+  --color-field: #ffffff;
+  --color-ink: #00206d;          /* navy headings, same as "Ismail" in the logo */
+  --color-muted: #42506e;        /* body text */
+  --color-subtle: #68779a;
+  --color-line: #dbe3f0;         /* card borders */
+  --color-divider: #e6ecf5;
+  --color-on-brand: #ffffff;
+
+  --color-sale: #d32f2f;
+  --color-whatsapp: #25d366;
+
+  --breakpoint-xs: 30rem;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-page text-ink font-sans antialiased; }
+  h1, h2, h3 { letter-spacing: -0.015em; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+}
+
+@utility container-page { @apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8; }
+
+/* Buttons are pills */
+@utility btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold transition disabled:opacity-60; }
+@utility btn-primary { @apply btn bg-accent text-on-accent shadow-[0_8px_22px_-8px_rgba(12,174,238,.7)] hover:bg-accent-dark; }
+@utility btn-outline { @apply btn border-[1.5px] border-brand text-brand-ink bg-surface hover:bg-brand hover:text-on-brand; }
+@utility btn-light { @apply btn border-[1.5px] border-white/60 text-white hover:bg-white hover:text-ink; }
+@utility btn-md { @apply h-11 px-6 text-[15px]; }
+@utility btn-sm { @apply h-9 px-4 text-sm; }
+
+@utility field { @apply w-full rounded-xl border border-line bg-field px-3.5 py-2.5 text-[15px] text-ink outline-none placeholder:text-subtle focus:border-brand focus:ring-4 focus:ring-brand/10; }
+@utility label { @apply flex flex-col gap-1.5 text-[13.5px] font-semibold text-muted; }
+
+@utility card { @apply rounded-2xl border border-line bg-surface shadow-[0_1px_2px_rgba(14,27,51,.04)]; }
+/* small capital label above headings: "WHY BUY FROM US" */
+@utility eyebrow { @apply text-[12px] font-bold uppercase tracking-[2px] text-brand; }
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@keyframes pop-in { from { opacity: 0; transform: translateY(8px); } }
+.animate-pop { animation: pop-in .18s ease-out; }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.animate-float { animation: float 5s ease-in-out infinite; }
+.animate-float-slow { animation: float 7s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .animate-float, .animate-float-slow { animation: none; } }
