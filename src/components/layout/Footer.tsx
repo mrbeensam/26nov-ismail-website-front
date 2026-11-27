@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Youtube, Twitter, Phone, Mail, MapPin, BadgeCheck } from 'lucide-react';
+import { Phone, Mail, MapPin, BadgeCheck } from 'lucide-react';
 import { Logo } from '../common/Logo';
 import { SITE } from '../../data/site';
 
@@ -9,13 +9,6 @@ const COMPANY = [
   { label: 'FAQs', to: '/info/faq' },
   { label: 'Terms and Conditions', to: '/info/terms' },
   { label: 'Privacy Policy', to: '/info/privacy' },
-];
-
-const SOCIAL = [
-  { label: 'Facebook', href: SITE.social.facebook, icon: Facebook },
-  { label: 'Instagram', href: SITE.social.instagram, icon: Instagram },
-  { label: 'YouTube', href: SITE.social.youtube, icon: Youtube },
-  { label: 'X (Twitter)', href: SITE.social.x, icon: Twitter },
 ];
 
 function Column({ title, links }: { title: string; links: { label: string; to: string }[] }) {
@@ -51,14 +44,6 @@ export function Footer() {
             <li className="flex gap-2.5"><MapPin size={18} className="mt-0.5 shrink-0 text-accent-light" />{SITE.address}</li>
             <li className="flex gap-2.5"><BadgeCheck size={18} className="mt-0.5 shrink-0 text-accent-light" /><div><p>Drug Licence No.</p>{SITE.drugLicences.map(l => <p key={l}>{l}</p>)}</div></li>
           </ul>
-          <div className="mt-6 flex gap-2.5">
-            {SOCIAL.map(s => (
-              <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}
-                className="grid size-10 place-items-center rounded-full bg-white/10 text-white ring-1 ring-white/15 transition hover:bg-accent hover:text-on-accent hover:ring-accent">
-                <s.icon size={18} />
-              </a>
-            ))}
-          </div>
         </div>
         <Column title="Quick links" links={COMPANY} />
       </div>

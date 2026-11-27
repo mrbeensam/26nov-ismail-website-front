@@ -17,12 +17,6 @@ export const SITE = {
   // Drug licence numbers as printed on the store stamp
   drugLicences: ['20-MH-MZ3-149205', '21-MH-MZ3-149206', '20C-MH-MZ3-149207'],
   freeDeliveryAbove: 499,
-  social: {
-    facebook: 'https://facebook.com/',
-    instagram: 'https://instagram.com/',
-    youtube: 'https://youtube.com/',
-    x: 'https://x.com/',
-  },
 };
 
 export const whatsappLink = (text = `Hello ${SITE.name}, I'd like to order some medicines.`) =>
