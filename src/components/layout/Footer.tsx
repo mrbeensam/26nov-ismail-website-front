@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Youtube, Twitter, Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Twitter, Phone, Mail, MapPin, BadgeCheck } from 'lucide-react';
 import { Logo } from '../common/Logo';
 import { SITE } from '../../data/site';
 
@@ -48,8 +48,8 @@ export function Footer() {
           <ul className="mt-5 space-y-2.5 text-[15px] text-white/80">
             <li className="flex gap-2.5"><Phone size={18} className="mt-0.5 shrink-0 text-accent-light" /><a href={SITE.phoneHref} className="hover:text-white">{SITE.phoneDisplay}</a></li>
             <li className="flex gap-2.5"><Mail size={18} className="mt-0.5 shrink-0 text-accent-light" /><a href={`mailto:${SITE.email}`} className="hover:text-white">{SITE.email}</a></li>
-            <li className="flex gap-2.5"><Clock size={18} className="mt-0.5 shrink-0 text-accent-light" />{SITE.supportHours}, all days</li>
             <li className="flex gap-2.5"><MapPin size={18} className="mt-0.5 shrink-0 text-accent-light" />{SITE.address}</li>
+            <li className="flex gap-2.5"><BadgeCheck size={18} className="mt-0.5 shrink-0 text-accent-light" /><div><p>Drug Licence No.</p>{SITE.drugLicences.map(l => <p key={l}>{l}</p>)}</div></li>
           </ul>
           <div className="mt-6 flex gap-2.5">
             {SOCIAL.map(s => (

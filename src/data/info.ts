@@ -10,17 +10,18 @@ export const INFO_PAGES: Record<string, InfoPage> = {
     intro: `${SITE.name} is a family pharmacy built on one simple idea: every customer should leave feeling looked after, not just served.`,
     sections: [
       { heading: 'What we stand for', body: 'We buy only from licensed distributors, check batch numbers and expiry dates on every pack, and never dispense a prescription medicine without a valid prescription checked by our pharmacist.' },
-      { heading: 'How we help', body: `From monthly refills for elderly parents to a baby's first fever, we take the time to explain your medicines clearly. Reach us in store, by phone or on WhatsApp, ${SITE.supportHours}.` },
+      { heading: 'How we help', body: `From monthly refills for elderly parents to a baby's first fever, we take the time to explain your medicines clearly. Reach us in store, by phone or on WhatsApp.` },
     ],
   },
   contact: {
     title: 'Get in Touch',
     intro: 'Questions about an order, a prescription or a product? We are just a message away.',
     sections: [
-      { heading: 'Call', body: `${SITE.phoneDisplay} (${SITE.supportHours}, 7 days a week)` },
+      { heading: 'Call', body: SITE.phoneDisplay },
       { heading: 'WhatsApp', body: SITE.whatsappDisplay },
       { heading: 'Email', body: SITE.email },
       { heading: 'Store address', body: SITE.address },
+      { heading: 'Drug licence numbers', body: SITE.drugLicences.join('\n') },
     ],
   },
   faq: {

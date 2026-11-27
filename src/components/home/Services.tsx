@@ -3,12 +3,12 @@ import { SectionHeader } from '../common/SectionHeader';
 
 // Photos: public/images (CC0, see CREDITS.md there)
 const SERVICES = [
-  { icon: ShieldCheck, img: 'genuine-medicines', title: 'Medicines you can rely on', text: 'Stocked only from licensed distributors and stored the way the label asks.' },
-  { icon: Pill, img: 'prescription-capsules', title: 'Prescriptions handled with care', text: 'Our pharmacist reads every prescription before a single tablet is packed.' },
-  { icon: Stethoscope, img: 'pharmacist', title: 'Ask us anything', text: 'Not sure when to take a medicine or if there is a cheaper option? Just ask — in store or over the phone.' },
-  { icon: Baby, img: 'personal-care', title: 'Everyday health & family care', text: 'Baby care, skin care, supplements and first-aid — the daily essentials your home needs.' },
-  { icon: Bike, img: 'home-delivery', title: 'Delivered to your home', text: 'Place your order by phone or WhatsApp and we will bring it to your door.' },
-  { icon: FileText, img: 'store-shelves', title: 'Clear bills, no surprises', text: 'You get an itemised bill with every order, so you know exactly what you paid for.' },
+  { icon: ShieldCheck, img: 'medicines-capsules', title: 'Medicines you can rely on', text: 'Stocked only from licensed distributors and stored the way the label asks.' },
+  { icon: Pill, img: 'pills-on-leaf', title: 'Prescriptions handled with care', text: 'Our pharmacist reads every prescription before a single tablet is packed.' },
+  { icon: Stethoscope, img: 'pharmacist-advice', title: 'Ask us anything', text: 'Not sure when to take a medicine or if there is a cheaper option? Just ask — in store or over the phone.' },
+  { icon: Baby, img: 'skincare-care', title: 'Everyday health & family care', text: 'Baby care, skin care, supplements and first-aid — the daily essentials your home needs.' },
+  { icon: Bike, img: 'delivery-parcel', title: 'Delivered to your home', text: 'Place your order by phone or WhatsApp and we will bring it to your door.' },
+  { icon: FileText, img: 'blister-packs', title: 'Clear bills, no surprises', text: 'You get an itemised bill with every order, so you know exactly what you paid for.' },
 ];
 
 /** "Why Ismail Medical" photo cards */

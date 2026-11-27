@@ -5,7 +5,7 @@ const FEATURES = [
   { icon: BadgeCheck, title: 'Authentic Products', text: 'Checked batch & expiry on every pack' },
   { icon: IndianRupee, title: 'Honest Pricing', text: 'Price confirmed before we deliver' },
   { icon: Bike, title: 'Quick Home Delivery', text: `Free above ₹${SITE.freeDeliveryAbove}` },
-  { icon: MessagesSquare, title: 'Talk to a Pharmacist', text: `${SITE.supportHours}, all days` },
+  { icon: MessagesSquare, title: 'Talk to a Pharmacist', text: 'Call or WhatsApp us' },
 ];
 
 /** White card that overlaps the bottom of the hero */
